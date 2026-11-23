@@ -28,8 +28,8 @@
     "season": "SPRING",
     "seasonYear": 2011,
     "averageScore": 89,
-    "popularity": 607429,
-    "favourites": 54458,
+    "popularity": 608957,
+    "favourites": 54556,
     "genres": [
       "Drama",
       "Psychological",
@@ -110,8 +110,8 @@
     "season": "WINTER",
     "seasonYear": 2012,
     "averageScore": 81,
-    "popularity": 117773,
-    "favourites": 1032,
+    "popularity": 118020,
+    "favourites": 1036,
     "genres": [
       "Comedy",
       "Romance",
@@ -165,8 +165,8 @@
     "season": "SPRING",
     "seasonYear": 2013,
     "averageScore": 82,
-    "popularity": 142547,
-    "favourites": 2191,
+    "popularity": 142848,
+    "favourites": 2195,
     "genres": [
       "Drama",
       "Romance",
@@ -225,7 +225,7 @@
     "season": "FALL",
     "seasonYear": 2014,
     "averageScore": 72,
-    "popularity": 33233,
+    "popularity": 33295,
     "favourites": 197,
     "genres": [
       "Comedy",
@@ -277,8 +277,8 @@
     "season": "FALL",
     "seasonYear": 2015,
     "averageScore": 81,
-    "popularity": 85392,
-    "favourites": 910,
+    "popularity": 85589,
+    "favourites": 908,
     "genres": [
       "Drama",
       "Psychological",
@@ -336,8 +336,8 @@
     "season": "SPRING",
     "seasonYear": 2018,
     "averageScore": 84,
-    "popularity": 226932,
-    "favourites": 8047,
+    "popularity": 227410,
+    "favourites": 8065,
     "genres": [
       "Drama",
       "Psychological",
@@ -401,8 +401,8 @@
     "season": "WINTER",
     "seasonYear": 2019,
     "averageScore": 72,
-    "popularity": 39305,
-    "favourites": 299,
+    "popularity": 39392,
+    "favourites": 300,
     "genres": [
       "Comedy",
       "Sci-Fi"
@@ -456,8 +456,8 @@
     "season": null,
     "seasonYear": null,
     "averageScore": 77,
-    "popularity": 8077,
-    "favourites": 254,
+    "popularity": 8090,
+    "favourites": 253,
     "genres": [
       "Drama",
       "Mystery",
@@ -551,7 +551,7 @@
     "season": null,
     "seasonYear": null,
     "averageScore": 71,
-    "popularity": 1560,
+    "popularity": 1563,
     "favourites": 19,
     "genres": [
       "Sci-Fi"
@@ -598,7 +598,7 @@
     "season": null,
     "seasonYear": null,
     "averageScore": 76,
-    "popularity": 1882,
+    "popularity": 1890,
     "favourites": 32,
     "genres": [
       "Drama",
@@ -646,7 +646,7 @@
     "season": null,
     "seasonYear": null,
     "averageScore": null,
-    "popularity": 319,
+    "popularity": 324,
     "favourites": 19,
     "genres": [
       "Drama",
@@ -744,7 +744,7 @@
     "season": null,
     "seasonYear": null,
     "averageScore": 65,
-    "popularity": 867,
+    "popularity": 873,
     "favourites": 9,
     "genres": [
       "Adventure",
@@ -797,7 +797,7 @@
     "season": null,
     "seasonYear": null,
     "averageScore": 68,
-    "popularity": 565,
+    "popularity": 566,
     "favourites": 11,
     "genres": [
       "Comedy",
@@ -846,7 +846,7 @@
     "season": null,
     "seasonYear": null,
     "averageScore": null,
-    "popularity": 342,
+    "popularity": 345,
     "favourites": 4,
     "genres": [
       "Romance",
@@ -999,7 +999,7 @@
     "season": null,
     "seasonYear": null,
     "averageScore": null,
-    "popularity": 350,
+    "popularity": 351,
     "favourites": 3,
     "genres": [
       "Comedy",
@@ -1048,7 +1048,7 @@
     "season": null,
     "seasonYear": null,
     "averageScore": 67,
-    "popularity": 735,
+    "popularity": 737,
     "favourites": 5,
     "genres": [
       "Comedy",
@@ -1156,7 +1156,7 @@
     "season": null,
     "seasonYear": null,
     "averageScore": 63,
-    "popularity": 491,
+    "popularity": 493,
     "favourites": 2,
     "genres": [
       "Comedy",
@@ -1273,7 +1273,7 @@
     "season": null,
     "seasonYear": null,
     "averageScore": 80,
-    "popularity": 1720,
+    "popularity": 1723,
     "favourites": 53,
     "genres": [
       "Adventure",
@@ -1370,7 +1370,7 @@
     "season": null,
     "seasonYear": null,
     "averageScore": null,
-    "popularity": 124,
+    "popularity": 125,
     "favourites": 1,
     "genres": [
       "Comedy",
@@ -1486,7 +1486,7 @@
     "season": null,
     "seasonYear": null,
     "averageScore": 69,
-    "popularity": 812,
+    "popularity": 813,
     "favourites": 7,
     "genres": [
       "Drama",
@@ -1541,7 +1541,7 @@
     "season": null,
     "seasonYear": null,
     "averageScore": 74,
-    "popularity": 1011,
+    "popularity": 1013,
     "favourites": 26,
     "genres": [
       "Drama",
@@ -1641,7 +1641,7 @@
     "season": null,
     "seasonYear": null,
     "averageScore": 70,
-    "popularity": 863,
+    "popularity": 865,
     "favourites": 9,
     "genres": [
       "Drama",
@@ -1695,7 +1695,7 @@
     "season": null,
     "seasonYear": null,
     "averageScore": 77,
-    "popularity": 2051,
+    "popularity": 2055,
     "favourites": 76,
     "genres": [
       "Drama",
@@ -1754,7 +1754,7 @@
     "season": null,
     "seasonYear": null,
     "averageScore": 65,
-    "popularity": 513,
+    "popularity": 516,
     "favourites": 1,
     "genres": [
       "Drama",
